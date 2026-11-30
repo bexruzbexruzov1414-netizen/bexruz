@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>BILIM.COM — Bilim olishning yangi yo‘li</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#172033;--muted:#68758b;--brand:#5b5cf0;--brand2:#16b8a6;--line:#e6ebf3;--shadow:0 18px 50px rgba(25,40,80,.09)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1160px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-size:24px;font-weight:900;letter-spacing:-1px;color:var(--ink);text-decoration:none}.logo span{color:var(--brand)}
+nav{display:flex;gap:24px}nav a{color:var(--muted);text-decoration:none;font-weight:650;font-size:14px}nav a:hover{color:var(--brand)}
+.actions{display:flex;gap:10px;align-items:center}.btn{padding:11px 17px;border-radius:12px;font-weight:750;background:var(--brand);color:white;box-shadow:0 8px 18px #5b5cf033}.btn.light{background:#eef0ff;color:var(--brand);box-shadow:none}.iconbtn{background:#f0f2f8;border-radius:11px;padding:10px;color:var(--ink)}
+.hero{padding:76px 0 54px;background:radial-gradient(circle at 85% 20%,#dcdcff 0,transparent 27%),radial-gradient(circle at 10% 90%,#d7fff6 0,transparent 24%)}
+.heroGrid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}.eyebrow{display:inline-flex;background:#e9eaff;color:#4c4de0;border-radius:99px;padding:8px 13px;font-weight:800;font-size:12px;letter-spacing:.5px}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.03;letter-spacing:-3px;margin:20px 0}.gradient{background:linear-gradient(90deg,var(--brand),#12a994);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);line-height:1.7;max-width:590px}.heroBtns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.stats{display:flex;gap:30px;margin-top:38px}.stat strong{display:block;font-size:24px}.stat small{color:var(--muted)}
+.heroCard{background:linear-gradient(145deg,#24265e,#5c5df3);border-radius:28px;padding:28px;color:white;box-shadow:0 25px 60px #4546b344;transform:rotate(1deg)}
+.heroCard .top{display:flex;justify-content:space-between;align-items:center}.pill{font-size:12px;background:#ffffff25;padding:7px 10px;border-radius:99px}.heroCard h3{font-size:25px;margin:34px 0 8px}.progress{height:9px;background:#ffffff30;border-radius:20px;margin:16px 0}.progress i{display:block;width:72%;height:100%;background:#43e0c1;border-radius:20px}.lesson{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid #ffffff25}.lesson b{font-size:14px}.lesson small{display:block;color:#d3d5ff;margin-top:3px}
+section{padding:64px 0}.sectionHead{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:25px}.sectionHead h2{font-size:32px;letter-spacing:-1px;margin:0 0 7px}.sectionHead p{margin:0;color:var(--muted)}
+.searchbar{display:flex;gap:10px;background:white;border:1px solid var(--line);border-radius:15px;padding:10px;max-width:390px;width:100%}.searchbar input{border:0;outline:0;min-width:0;flex:1;padding:4px 8px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.filter{background:#fff;border:1px solid var(--line);color:var(--muted);padding:9px 14px;border-radius:99px;font-weight:700}.filter.active{background:#ececff;color:var(--brand);border-color:#dadaff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.course{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 25px #1c2b4d08;transition:.2s}.course:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.cover{height:142px;padding:20px;display:flex;align-items:end;justify-content:space-between;color:white;font-size:38px}.cover span{font-size:12px;background:#ffffff30;padding:7px 10px;border-radius:99px;font-weight:800}.c1{background:linear-gradient(135deg,#5964ef,#9c6cff)}.c2{background:linear-gradient(135deg,#0eaa9a,#57d7ba)}.c3{background:linear-gradient(135deg,#f18a4d,#f2c15c)}.c4{background:linear-gradient(135deg,#344b73,#6389c6)}.c5{background:linear-gradient(135deg,#d84e8b,#ff9aaf)}.c6{background:linear-gradient(135deg,#4c5a68,#9aa9b8)}
+.courseBody{padding:19px}.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;font-weight:700}.course h3{margin:12px 0 7px;font-size:19px}.course p{color:var(--muted);font-size:14px;line-height:1.55;min-height:43px}.courseFoot{display:flex;justify-content:space-between;align-items:center;margin-top:17px}.price{font-weight:850}.enroll{background:#f0f1ff;color:var(--brand);padding:9px 13px;border-radius:10px;font-weight:800}
+.featureGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:white;border:1px solid var(--line);padding:23px;border-radius:18px}.feature .emoji{font-size:27px}.feature h3{margin:13px 0 6px}.feature p{color:var(--muted);line-height:1.6;font-size:14px;margin:0}
+.quiz{background:linear-gradient(120deg,#20245b,#5558e9);color:white;border-radius:26px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px}.quiz p{color:#d9dcff;margin-bottom:0}.quiz .btn{background:#fff;color:#4448d9;box-shadow:none}
+footer{background:#11182a;color:white;padding:38px 0;margin-top:40px}.footerIn{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footerIn p{color:#aab3c7;font-size:13px}
+.modal{position:fixed;inset:0;background:#10182799;display:none;place-items:center;padding:20px;z-index:30}.modal.show{display:grid}.dialog{background:white;color:var(--ink);padding:27px;border-radius:22px;width:min(460px,100%);box-shadow:var(--shadow)}.dialog h2{margin-top:0}.dialog input{width:100%;padding:13px;border:1px solid var(--line);border-radius:11px;margin:7px 0 13px;outline-color:var(--brand)}.dialog .btn{width:100%;margin-top:8px}.close{float:right;background:#f1f2f7;border-radius:9px;padding:7px 10px}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#172033;color:white;padding:12px 18px;border-radius:12px;display:none;z-index:50}
+.adminPanel{display:none;background:white;border:1px solid var(--line);border-radius:20px;padding:22px;margin-top:20px}.adminPanel.show{display:block}.adminPanel input{padding:10px;border:1px solid var(--line);border-radius:9px;margin:5px}
+@media(max-width:850px){nav{display:none}.heroGrid{grid-template-columns:1fr}.heroCard{max-width:520px}.grid{grid-template-columns:repeat(2,1fr)}.featureGrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{padding:0 16px}.nav{height:66px}.logo{font-size:21px}.actions .light{display:none}.hero{padding:52px 0 35px}h1{letter-spacing:-2px}.stats{gap:18px}.stat strong{font-size:20px}section{padding:46px 0}.sectionHead{align-items:stretch;flex-direction:column}.searchbar{max-width:none}.grid,.featureGrid{grid-template-columns:1fr}.quiz{align-items:flex-start;flex-direction:column;padding:25px}.heroCard{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#">BILIM<span>.COM</span></a>
+<nav><a href="#kurslar">Kurslar</a><a href="#afzalliklar">Afzalliklar</a><a href="#test">Bilimingizni sinang</a></nav>
+<div class="actions"><button class="iconbtn" onclick="toggleTheme()" title="Rangni almashtirish">◐</button><button class="btn light" onclick="openModal('login')">Kirish</button><button class="btn" onclick="openModal('register')">Ro‘yxatdan o‘tish</button></div>
+</div></header>
+<main>
+<div class="hero"><div class="wrap heroGrid">
+<div><span class="eyebrow">🚀 KELAJAGINGIZNI BILIM BILAN QURING</span><h1>Bilim — eng katta <span class="gradient">kuchingiz.</span></h1><p class="lead">O‘zingizga mos kurslarni tanlang, yangi ko‘nikmalarni egallang va maqsadlaringiz sari ishonch bilan qadam tashlang.</p>
+<div class="heroBtns"><a class="btn" href="#kurslar" style="text-decoration:none">Kurslarni ko‘rish →</a><a class="btn light" href="#test" style="text-decoration:none">Test ishlash</a></div>
+<div class="stats"><div class="stat"><strong>12+</strong><small>O‘quv yo‘nalishi</small></div><div class="stat"><strong>100%</strong><small>O‘rganishga imkon</small></div><div class="stat"><strong>24/7</strong><small>O‘qish imkoniyati</small></div></div></div>
+<div class="heroCard"><div class="top"><b>🎓 BILIM AKADEMIYASI</b><span class="pill">O‘quv paneli</span></div><h3>Bugun yangi bilim oling!</h3><p style="color:#d9dcff;margin:0">O‘rganish yo‘lingizni boshlang</p><div class="progress"><i></i></div><div style="display:flex;justify-content:space-between;font-size:12px;color:#d9dcff"><span>Namunaviy rivojlanish</span><b>72%</b></div><div style="margin-top:24px"><div class="lesson"><span>📘</span><div><b>Matematika asoslari</b><small>12 ta dars</small></div><span style="margin-left:auto">›</span></div><div class="lesson"><span>💻</span><div><b>Kompyuter savodxonligi</b><small>8 ta dars</small></div><span style="margin-left:auto">›</span></div><div class="lesson"><span>🌍</span><div><b>Ingliz tili</b><small>16 ta dars</small></div><span style="margin-left:auto">›</span></div></div></div>
+</div></div>
+<section id="kurslar"><div class="wrap">
+<div class="sectionHead"><div><h2>Ommabop kurslar</h2><p>O‘zingizga mos yo‘nalishni tanlang va o‘rganishni boshlang.</p></div><div class="searchbar"><span>⌕</span><input id="search" placeholder="Kurs qidirish..." oninput="renderCourses()"></div></div>
+<div class="filters" id="filters"><button class="filter active" data-cat="Barchasi">Barchasi</button><button class="filter" data-cat="Fanlar">Fanlar</button><button class="filter" data-cat="Texnologiya">Texnologiya</button><button class="filter" data-cat="Tillar">Tillar</button><button class="filter" data-cat="Ijod">Ijod</button></div>
+<div class="grid" id="courseGrid"></div>
+</div></section>
+<section id="afzalliklar" style="background:#edf1f8"><div class="wrap"><div class="sectionHead"><div><h2>Nega BILIM.COM?</h2><p>O‘rganishni qulay va samarali qiladigan imkoniyatlar.</p></div></div>
+<div class="featureGrid"><div class="feature"><div class="emoji">📱</div><h3>Har qanday qurilmada</h3><p>Telefon, planshet yoki kompyuterda qulay foydalaning.</p></div><div class="feature"><div class="emoji">🎯</div><h3>Maqsadli o‘rganish</h3><p>O‘zingizga kerakli mavzuni tanlab, bosqichma-bosqich rivojlaning.</p></div><div class="feature"><div class="emoji">⚡</div><h3>Tezkor qidiruv</h3><p>Kurslar orasidan keraklisini bir zumda toping.</p></div></div>
+</div></section>
+<section id="test"><div class="wrap"><div class="quiz"><div><span class="pill">🧠 MINI TEST</span><h2 style="font-size:28px;margin:14px 0 8px">Bilimingizni sinab ko‘ring!</h2><p>Qisqa savollarga javob bering va natijangizni ko‘ring.</p></div><button class="btn" onclick="startQuiz()">Testni boshlash →</button></div><div id="quizArea"></div></div></section>
+<section><div class="wrap"><div class="sectionHead"><div><h2>Sayt boshqaruvi</h2><p>Administrator bo‘limi — namuna rejimida.</p></div><button class="btn light" onclick="adminLogin()">Admin panel</button></div><div class="adminPanel" id="adminPanel"><h3>⚙️ Administrator paneli</h3><p>Bu demo panel. Kurslar soni: <b id="adminCount">6</b></p><p>Sayt holati: <b style="color:#0c9b82">Faol (demo)</b></p><button class="btn" onclick="addDemoCourse()">Namuna kurs qo‘shish</button> <button class="btn light" onclick="document.getElementById('adminPanel').classList.remove('show')">Yopish</button></div></div></section>
+</main>
+<footer><div class="wrap footerIn"><div><a class="logo" href="#" style="color:white">BILIM<span>.COM</span></a><p>Bilim olish — kelajakka sarmoya.</p></div><div><b>Aloqa</b><p>Telegram: @bilim_support<br>© 2026 BILIM.COM</p></div></div></footer>
+<div class="modal" id="modal"><div class="dialog"><button class="close" onclick="closeModal()">✕</button><h2 id="modalTitle">Kirish</h2><form onsubmit="submitAuth(event)"><label>Ismingiz</label><input id="nameField" placeholder="Ismingiz" style="display:none"><label>Email</label><input type="email" required placeholder="example@mail.com"><label>Parol</label><input type="password" required minlength="4" placeholder="Kamida 4 ta belgi"><button class="btn" type="submit" id="authButton">Kirish</button></form><p style="font-size:12px;color:#68758b">Demo: ma’lumotlar faqat ushbu brauzerda saqlanadi.</p></div></div>
+<div id="toast"></div>
+<script>
+const courses=[
+{title:"Matematika",cat:"Fanlar",level:"Boshlang‘ich",lessons:18,price:"Bepul",desc:"Mantiqiy fikrlash va hisoblash ko‘nikmalarini rivojlantiring.",icon:"➗",cover:"c1"},
+{title:"Ingliz tili",cat:"Tillar",level:"Barcha daraja",lessons:24,price:"Bepul",desc:"So‘z boyligi, grammatika va kundalik suhbat.",icon:"🌍",cover:"c2"},
+{title:"Dasturlash asoslari",cat:"Texnologiya",level:"Boshlang‘ich",lessons:20,price:"Bepul",desc:"HTML, CSS va JavaScript bilan ilk loyihangizni yarating.",icon:"💻",cover:"c3"},
+{title:"Kompyuter savodxonligi",cat:"Texnologiya",level:"Boshlang‘ich",lessons:12,price:"Bepul",desc:"Kompyuterdan ishonchli va samarali foydalanishni o‘rganing.",icon:"🖥️",cover:"c4"},
+{title:"Ona tili",cat:"Fanlar",level:"O‘rta",lessons:16,price:"Bepul",desc:"Imlo, grammatika va nutq madaniyatini mustahkamlang.",icon:"📚",cover:"c5"},
+{title:"Grafik dizayn",cat:"Ijod",level:"Boshlang‘ich",lessons:14,price:"Bepul",desc:"Ranglar, kompozitsiya va dizayn asoslari bilan tanishing.",icon:"🎨",cover:"c6"}
+];let activeCat="Barchasi";
+function renderCourses(){let q=document.getElementById('search').value.toLowerCase();let list=courses.filter(c=>(activeCat==="Barchasi"||c.cat===activeCat)&&(c.title+" "+c.desc+" "+c.cat).toLowerCase().includes(q));document.getElementById('courseGrid').innerHTML=list.length?list.map(c=>`<article class="course"><div class="cover ${c.cover}">${c.icon}<span>${c.cat}</span></div><div class="courseBody"><div class="meta"><span>${c.level}</span><span>📖 ${c.lessons} dars</span></div><h3>${c.title}</h3><p>${c.desc}</p><div class="courseFoot"><span class="price">${c.price}</span><button class="enroll" onclick="enroll('${c.title}')">O‘rganish →</button></div></div></article>`).join(''):'<p>Hech qanday kurs topilmadi.</p>';document.getElementById('adminCount').textContent=courses.length}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeCat=b.dataset.cat;renderCourses()}));
+function toast(t){let e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2600)}
+function enroll(n){toast('“'+n+'” kursi tanlandi. Tez orada darslar qo‘shiladi!')}
+let mode='login';function openModal(m){mode=m;document.getElementById('modalTitle').textContent=m==='login'?'Hisobga kirish':'Ro‘yxatdan o‘tish';document.getElementById('authButton').textContent=m==='login'?'Kirish':'Ro‘yxatdan o‘tish';document.getElementById('nameField').style.display=m==='login'?'none':'block';document.getElementById('nameField').required=m!=='login';document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function submitAuth(e){e.preventDefault();let user={name:document.getElementById('nameField').value||'Foydalanuvchi',email:e.target.querySelector('input[type=email]').value};localStorage.setItem('bilim_user',JSON.stringify(user));closeModal();toast('Muvaffaqiyatli! Xush kelibsiz, '+user.name)}
+function adminLogin(){let p=prompt('Demo admin parolini kiriting:');if(p==='BILIM2026'){document.getElementById('adminPanel').classList.add('show');toast('Admin panel ochildi')}else if(p!==null)toast('Parol noto‘g‘ri')}
+function addDemoCourse(){courses.push({title:'Yangi namuna kursi',cat:'Ijod',level:'Yangi',lessons:5,price:'Bepul',desc:'Administrator qo‘shgan demo kurs.',icon:'✨',cover:'c1'});renderCourses();toast('Namuna kurs qo‘shildi')}
+function toggleTheme(){let dark=document.body.dataset.dark!=='1';document.body.dataset.dark=dark?'1':'0';document.documentElement.style.setProperty('--bg',dark?'#111827':'#f4f7fb');document.documentElement.style.setProperty('--card',dark?'#1e293b':'#fff');document.documentElement.style.setProperty('--ink',dark?'#f1f5f9':'#172033');document.documentElement.style.setProperty('--muted',dark?'#aab6ca':'#68758b');document.documentElement.style.setProperty('--line',dark?'#334155':'#e6ebf3');document.querySelector('header').style.background=dark?'rgba(17,24,39,.92)':'rgba(255,255,255,.9)';document.querySelectorAll('.feature,.searchbar,.adminPanel').forEach(x=>x.style.background=dark?'#1e293b':'white')}
+const questions=[{q:"HTML nima uchun ishlatiladi?",a:["Veb sahifa tuzilishi","Rasm tahrirlash","Video montaj"],correct:0},{q:"5 × 6 nechaga teng?",a:["25","30","35"],correct:1},{q:"“Apple” so‘zining tarjimasi qaysi?",a:["Kitob","Olma","Daraxt"],correct:1}];let qi=0,score=0;
+function startQuiz(){qi=0;score=0;showQuestion()}
+function showQuestion(){let area=document.getElementById('quizArea');if(qi>=questions.length){area.innerHTML=`<div class="feature" style="margin-top:18px"><h3>Natija: ${score}/${questions.length}</h3><p>${score===3?'Ajoyib! Barcha javoblar to‘g‘ri.':'Yaxshi urinish! Yana mashq qilib ko‘ring.'}</p><button class="btn" onclick="startQuiz()">Qayta ishlash</button></div>`;return}let q=questions[qi];area.innerHTML=`<div class="feature" style="margin-top:18px"><small>SAVOL ${qi+1}/${questions.length}</small><h3>${q.q}</h3>${q.a.map((a,i)=>`<button class="filter" style="display:block;width:100%;text-align:left;margin:8px 0" onclick="answer(${i})">${a}</button>`).join('')}</div>`}
+function answer(i){if(i===questions[qi].correct)score++;qi++;showQuestion()}
+renderCourses();
+</script>
+</body></html>
